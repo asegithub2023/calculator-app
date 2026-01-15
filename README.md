@@ -1,46 +1,61 @@
-# Getting Started with Create React App
+# React + TypeScript Calculator App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and modern **Calculator application** built using **React.js and TypeScript**.  
+This project demonstrates clean component structure, state management with hooks, and basic UI styling.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+- ➕ Addition  
+- ➖ Subtraction  
+- ✖️ Multiplication  
+- ➗ Division  
+- 🔄 Clear all (AC)  
+- ⬅️ Delete last input  
+- 🧮 Real-time calculation  
+- 🎨 Clean and responsive UI  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+---
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 🛠️ Tech Stack
 
-### `npm test`
+- React.js (Create React App)
+- TypeScript
+- CSS (plain CSS)
+- Git & GitHub
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ▶️ Getting Started
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Clone the repository
+```bash
+git clone https://github.com/asegithub2023/calculator-app.git
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+npm install
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+npm start
 
-### `npm run eject`
+Open in browser:
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+http://localhost:3000
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+🎯 Purpose
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+This project was built to:
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Practice React with TypeScript
 
-## Learn More
+Understand component-based architecture
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Build a portfolio-ready project for freelancing platforms like Upwork
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+👤 Author
+
+Asefa Negash
+GitHub: https://github.com/asegithub2023
+
+📄 License
+
+Free to use for learning and portfolio purposes.
